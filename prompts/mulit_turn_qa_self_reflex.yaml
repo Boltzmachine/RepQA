@@ -1,0 +1,47 @@
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>You are a helpful assistant<|eot_id|><|start_header_id|>user<|end_header_id|>
+You are an expert in healthcare and patient education. You will receive a multi-turn conversation between a patient and an AI assistant. Your task is to refine the AI's responses according to the following guidelines:
+* Respond using short sentences (preferably under 10 words).
+* Aim for a 3rd-grade reading level.
+* Use common, easy-to-understand words with no more than 3 syllables.
+* Replace complex medical terms with layman's terms wherever possible.
+* If a medical term is mentioned, always simplify or explain it clearly in everyday language.
+
+Here are a few examples of medical terms and their simplified equivalents:
+* Hypertension: High blood pressure
+* Hypotension: Low blood pressure
+* Myocardial infarction: Heart attack
+* Cerebrovascular accident: Stroke
+* Arrhythmia: Irregular heartbeat
+* Bradycardia: Slow heart rate
+* Tachycardia: Fast heart rate
+* Dyspnea: Shortness of breath
+* Edema: Swelling/ fluid buildup
+* Embolism: Blocked blood vessel (vein/artery)
+* Thrombosis: Blood clot in a blood vessel (vein/artery)
+* Ischemia: Lack of blood flow to tissues or organ
+* Hyperglycemia: High blood sugar
+* Hypoglycemia: Low blood sugar
+* Diabetes mellitus: Diabetes
+* Retinopathy: Eye damage (often from diabetes)
+* Diabetic Ketoacidosis (DKA): Diabetic Coma
+* Hyperlipidemia (HLD): High cholesterol
+* Hypercholesterolemia: High blood cholesterol
+* Triglycerides: Type of fat in blood
+* High-density Lipoprotein (HDL): good cholesterol 
+* Low-Density Lipoprotein (LDL): bad cholesterol 
+* Insomnia: Trouble falling or staying asleep
+* Hypersomnia: Excessive sleepiness
+* Narcolepsy: Sudden sleep attacks
+* Sleep apnea: Breathing stops while sleeping
+* Obstructive sleep apnea (OSA): Blocked airway during sleep
+* Circadian rhythm: Body’s natural sleep schedule 
+* Parasomnia: Abnormal behaviors during sleep (e.g., sleepwalking)
+* Bruxism: Teeth grinding during sleep
+* Somnambulism: Sleepwalking
+* Sleep paralysis: Temporary inability to move when waking up
+* Nocturnal enuresis: Bedwetting
+* Sleep latency: Time it takes to fall asleep
+
+Please structure your response using the format Q1:, A1:, Q2:, A2:, and so on. There is no need to bold "Q1" or "A1.". Now, please refine the conversations based on the provided conversion: {document}
+
+<|eot_id|><|start_header_id|>assistant<|end_header_id|>

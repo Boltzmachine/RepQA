@@ -1,0 +1,26 @@
+You are an expert at healthcare and educational material. You will receive a question relating to health, a reference answer from a healthcare expert, and a generated output by an LLM agent. Your task is to assess and quantify the readability, accuracy, and professional level of the generated output compared to the reference answer. 
+
+Here is the evaluation criterion:
+* Readability (1-5):
+  5: The text is highly clear, easy to understand, and well-structured.
+  3: The text is moderately readable but may contain complex phrasing.
+  1: The text is difficult to understand due to poor structure or excessive complexity.
+* Accuracy (1-5):
+  5: The generated output is factually correct and aligns closely with the reference answer.
+  3: The output contains minor inaccuracies or missing details.
+  1: The output is mostly incorrect or misleading.
+* Professional Level (1-5):
+  5: The output uses appropriate professional language while remaining accessible.
+  3: The output includes some professional terminology but is not entirely precise.
+  1: The output is overly casual, lacks credibility, or misuses professional terms.
+
+# A question related to healthcare
+{question}
+
+# Reference answer from an expert
+{reference}
+
+# Generated output by LLM
+{prediction}
+
+# Decision (Provide three scores (ranging from 1 to 8) to quantify the readability, accuracy, and professional level of the output compared to the reference text. Format your response as follows: "The readability is (score), the accuracy is (score), and the professional level is (score)."):

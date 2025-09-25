@@ -1,0 +1,154 @@
+accelerate==1.6.0
+aiohappyeyeballs==2.6.1
+aiohttp==3.11.16
+aiosignal==1.3.2
+annotated-types==0.7.0
+antlr4-python3-runtime==4.9.3
+anyio==4.9.0
+asttokens==3.0.0
+async-timeout==5.0.1
+attrs==25.3.0
+bitsandbytes==0.45.2
+blis==0.7.11
+Brotli @ file:///home/conda/feedstock_root/build_artifacts/brotli-split_1725267488082/work
+catalogue==2.0.10
+certifi @ file:///home/conda/feedstock_root/build_artifacts/certifi_1739515848642/work/certifi
+cffi @ file:///home/conda/feedstock_root/build_artifacts/cffi_1725560520483/work
+charset-normalizer @ file:///home/conda/feedstock_root/build_artifacts/charset-normalizer_1735929714516/work
+click==8.1.8
+cloudpathlib==0.21.0
+confection==0.1.5
+contourpy==1.3.2
+coolname==2.2.0
+cycler==0.12.1
+cymem==2.0.11
+datasets==3.5.0
+decorator==5.2.1
+dill==0.3.8
+distro==1.9.0
+docker-pycreds==0.4.0
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.6.0/en_core_web_sm-3.6.0-py3-none-any.whl#sha256=83276fc78a70045627144786b52e1f2728ad5e29e5e43916ec37ea9c26a11212
+exceptiongroup==1.2.2
+executing==2.2.0
+filelock @ file:///home/conda/feedstock_root/build_artifacts/filelock_1741969488311/work
+fonttools==4.57.0
+frozenlist==1.5.0
+fsspec==2024.12.0
+gitdb==4.0.12
+GitPython==3.1.44
+gmpy2 @ file:///home/conda/feedstock_root/build_artifacts/gmpy2_1733462536562/work
+h11==0.14.0
+h2 @ file:///home/conda/feedstock_root/build_artifacts/h2_1738578511449/work
+hpack @ file:///home/conda/feedstock_root/build_artifacts/hpack_1737618293087/work
+httpcore==1.0.8
+httpx==0.28.1
+huggingface-hub==0.30.2
+hydra-core==1.3.2
+hyperframe @ file:///home/conda/feedstock_root/build_artifacts/hyperframe_1737618333194/work
+idna @ file:///home/conda/feedstock_root/build_artifacts/idna_1733211830134/work
+ipdb==0.13.13
+ipython==8.35.0
+jedi==0.19.2
+Jinja2 @ file:///home/conda/feedstock_root/build_artifacts/jinja2_1741263328855/work
+jiter==0.9.0
+joblib==1.4.2
+kiwisolver==1.4.8
+langcodes==3.5.0
+language_data==1.3.0
+lightning==2.5.1
+lightning-utilities==0.14.3
+line_profiler==4.2.0
+marisa-trie==1.2.1
+markdown-it-py==3.0.0
+MarkupSafe @ file:///home/conda/feedstock_root/build_artifacts/markupsafe_1733219680183/work
+matplotlib==3.10.1
+matplotlib-inline==0.1.7
+mdurl==0.1.2
+mpmath @ file:///home/conda/feedstock_root/build_artifacts/mpmath_1733302684489/work
+multidict==6.4.3
+multiprocess==0.70.16
+murmurhash==1.0.12
+networkx @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_networkx_1731521053/work
+nltk==3.9.1
+numpy==1.24.2
+omegaconf==2.3.0
+openai==1.72.0
+packaging==24.2
+pandas==2.2.3
+parso==0.8.4
+pathlib_abc==0.1.1
+pathy==0.11.0
+peft==0.14.0
+pexpect==4.9.0
+pillow @ file:///home/conda/feedstock_root/build_artifacts/pillow_1735929693232/work
+platformdirs==4.3.7
+preshed==3.0.9
+prompt_toolkit==3.0.51
+propcache==0.3.1
+protobuf==5.29.4
+psutil==7.0.0
+ptyprocess==0.7.0
+pudb==2024.1.3
+pure_eval==0.2.3
+pyarrow==19.0.1
+pycocoevalcap==1.2
+pycocotools==2.0.8
+pycparser @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pycparser_1733195786/work
+pydantic==2.11.3
+pydantic_core==2.33.1
+Pygments==2.19.1
+pyparsing==3.2.3
+PySocks @ file:///home/conda/feedstock_root/build_artifacts/pysocks_1733217236728/work
+python-dateutil==2.9.0.post0
+pytorch-lightning==2.5.1
+pytz==2025.2
+PyYAML @ file:///home/conda/feedstock_root/build_artifacts/pyyaml_1737454647378/work
+regex==2024.11.6
+requests @ file:///home/conda/feedstock_root/build_artifacts/requests_1733217035951/work
+rich==14.0.0
+safetensors==0.5.3
+scikit-learn==1.6.1
+scipy==1.15.2
+sentence-transformers==4.1.0
+sentry-sdk==2.26.1
+setproctitle==1.3.5
+shellingham==1.5.4
+six==1.17.0
+smart-open==6.4.0
+smmap==5.0.2
+sniffio==1.3.1
+spacy==3.6.1
+spacy-legacy==3.0.12
+spacy-loggers==1.0.5
+srsly==2.5.1
+stack-data==0.6.3
+sympy @ file:///home/conda/feedstock_root/build_artifacts/sympy_1736248176451/work
+textdistance==4.6.3
+thinc==8.1.12
+threadpoolctl==3.6.0
+tokenizers==0.21.1
+tomli==2.2.1
+torch==2.2.2
+torchaudio==2.2.2
+torchmetrics==1.7.1
+torchvision==0.17.2
+tqdm==4.67.1
+traitlets==5.14.3
+transformers==4.51.1
+triton==2.2.0
+trl==0.16.1
+typer==0.4.2
+typing-inspection==0.4.0
+typing_extensions @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_typing_extensions_1744302253/work
+tzdata==2025.2
+urllib3 @ file:///home/conda/feedstock_root/build_artifacts/urllib3_1744323578849/work
+urwid==2.6.16
+urwid_readline==0.15.1
+wandb==0.19.9
+wasabi==0.10.1
+wcwidth==0.2.13
+weasel==0.4.1
+wrapt==1.17.2
+xxhash==3.5.0
+yarl==1.19.0
+zstandard==0.23.0

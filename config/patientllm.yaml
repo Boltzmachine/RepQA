@@ -1,0 +1,21 @@
+stage: fit
+
+out_path: null
+
+seed: 42
+
+model_id: meta-llama/Llama-3.1-8B-Instruct
+max_steps: 50000
+logging_steps: 50
+nbit: 16
+lr: 1e-5
+beta: 0.05
+num_generations: 8
+token_level: false
+prompt: none
+
+source: online
+
+checkpoint: null
+resume_id: null
+run_name: null

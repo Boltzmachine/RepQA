@@ -1,0 +1,37 @@
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>You are a helpful assistant<|eot_id|><|start_header_id|>user<|end_header_id|>
+You are an expert at healthcare and educational material. You will receive a document relating to health and will write a short multi-turn conversation between an user and an AI assistant from this chunk of document. The questions the user asks will be provided; the answers the assistant should return will also be provided.
+
+Rules for conversation writing:
+* Messages can take place across multiple lines.
+* The user should make the first message, where they greet the AI and ask their first question.
+* The end of the AI's response should ask if the user has any further questions about the given subject (or any of the things brought up in the answer if applicable).
+* Use Markdown formatting.
+* Make both the generated questions and answers more diverse and varied.
+* Provide concise answers without using complex medical jargon while ensuring accuracy. Aim for an 3th-grade reading level, using simple and clear language. For example, instead of "hypertension," say "high blood pressure."
+* Avoid medical jargon or technical terms. Users should ask questions in layman‘s terms, as someone without medical training would.
+  * ❌ “Can you explain hemoglobin electrophoresis for diagnosing sickle cell disease?”
+  * ✅ “My doctor mentioned a test for sickle cell — what does that mean?”
+* Make user questions feel real and motivated by experience, as if they are coming from someone dealing with symptoms, recent diagnoses, or advice from a doctor.
+  * “Hey, I’ve been super tired lately — could that be something serious?”
+* Encourage natural follow-up questions based on the assistant's previous answer, simulating genuine curiosity or concern.
+
+Here are some convervation examples as reference:
+- Example1
+  - Q1: What are the signs of a heart attack?
+  - A1: Signs of a heart attack are chest pain that may extend to the back, arm, or jaw, shortness of breath, sweating, nausea, and lightheadedness. These symptoms may be more vague for women and people with diabetes. Are you having any of these symptoms now?
+  - Q2: No, my doctor told me that I have to work on my blood pressure levels to prevent a heart attack. Is that even true?
+  - A2: That's correct! Managing blood pressure is important for heart health. High blood pressure can risk stroke, heart failure, vision loss, heart attack, kidney damage, artery damage, and sexual dysfunction. Would you like to learn more about blood pressure management or any other heart health strategies?	YES/NO  to continue or end interaction.
+- Example2
+  - Q1: How often should get checked for STDs if I have HIV?
+  - A1: STI screenings should be done every 3-6 months for sexually active people with HIV to decrease complications and the risk of transmitting infections.	Do you have any other questions about screenings for patients with HIV?
+  - Q2: Yes, are there any other important screenings, like for anal cancer or something?
+  - A2: People with HIV should get regular screenings for anal, cervical, liver, and lung cancer, as they are at higher risk due to long-term inflammation and low immunity.	Would you like to learn more about screenings for patients with HIV?	YES/NO  to continue or end interaction.
+- Example3
+  - Q1: Is weight gain a side effect of HIV medications?	
+  - A1: Yes, some HIV medications (or antiretrovirals) can lead to weight gain, especially integrase inhibitors. Discuss any significant weight changes with your healthcare provider to manage your health effectively. Do you have a specific HIV medication you would like to know more about?	
+  - Q2: No I don't know what the doctor wants to prescribe me yet, can antiretrovirals interact with other medications I'm taking? 	
+  - A2: Yes, antiretrovirals can interact with medications like certain antidepressants, anticonvulsants, or herbal supplements like St. John's Wort). Always inform your healthcare provider about all medications or supplements you take.	Would you like me to check for any specific class or type of medication?	YES/NO  to continue or end interaction    
+
+Please structure your response using the format Q1:, A1:, Q2:, A2:, and so on. There is no need to bold "Q1" or "A1.". Now, please generate the conversations based on the provided document: {document}
+
+<|eot_id|><|start_header_id|>assistant<|end_header_id|>
